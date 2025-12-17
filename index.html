@@ -1,0 +1,1334 @@
+<!DOCTYPE html>
+
+<!--[if IE 8]><html class="ie" xmlns="http://www.w3.org/1999/xhtml" xml:lang="en-US" lang="en-US"> <![endif]-->
+<!--[if (gte IE 9)|!(IE)]><!-->
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en-US" lang="en-US">
+<!--<![endif]-->
+
+<head>
+    <meta charset="utf-8">
+    <title>IronCrown - Global Barbershop</title>
+    <meta name="author" content="mohammed aldomi">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description"
+        content="IronCrown Barbers - A global men’s grooming brand built on precision, discipline, and style.">
+
+    <!-- font -->
+    <link rel="stylesheet" href="assets/fonts/fonts.css">
+    <link rel="stylesheet" href="assets/icon/icomoon/style.css">
+    <!-- css -->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
+    <link rel="stylesheet" href="assets/css/animate.css">
+    <link rel="stylesheet" href="assets/css/odometer.min.css">
+    <link rel="stylesheet" href="assets/css/slick.css">
+    <link rel="stylesheet" href="assets/css/slick.theme.css">
+    <link rel="stylesheet" type="text/css" href="assets/css/styles.css">
+
+    <!-- Favicon and Touch Icons  -->
+    <link rel="shortcut icon" href="assets/images/logo/favicon.svg">
+    <link rel="apple-touch-icon" href="assets/images/logo/favicon.svg">
+
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="preconnect" href="https://images.unsplash.com">
+    <style>
+        /* ... existing root vars ... */
+        :root {
+            --black: #0B0B0B;
+            --primary: #B87333;
+            --secondary: #2E2E2E;
+            --primary-rgb: 184, 115, 51;
+            --white: #ffffff;
+        }
+
+        /* Footer Modernization */
+        .tf-footer {
+            background-color: var(--black);
+            border-top: 1px solid rgba(184, 115, 51, 0.2);
+            padding-top: 80px;
+            padding-bottom: 30px;
+        }
+
+        .footer-brand h2 {
+            font-size: 3rem;
+            color: var(--white);
+            line-height: 1;
+            margin-bottom: 20px;
+        }
+
+        .footer-brand p {
+            color: rgba(255, 255, 255, 0.6);
+            max-width: 300px;
+            margin-bottom: 30px;
+        }
+
+        .footer-widget h5 {
+            color: var(--primary);
+            margin-bottom: 20px;
+            font-size: 1.2rem;
+            letter-spacing: 2px;
+        }
+
+        .footer-menu-list li {
+            margin-bottom: 15px;
+        }
+
+        .footer-menu-list li a {
+            color: var(--white);
+            transition: color 0.3s ease;
+            font-family: "Montserrat", sans-serif;
+            font-size: 1rem;
+        }
+
+        .footer-menu-list li a:hover {
+            color: var(--primary);
+            padding-left: 5px;
+        }
+
+        .footer-contact li {
+            color: rgba(255, 255, 255, 0.7);
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .footer-contact i {
+            color: var(--primary);
+        }
+
+        .footer-bottom {
+            margin-top: 60px;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            padding-top: 30px;
+        }
+
+
+        body {
+            font-family: "Montserrat", sans-serif;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6,
+        .text-display-1,
+        .text-display-2,
+        .site-name,
+        .logo-site,
+        .menu-item,
+        .tf-btn {
+            font-family: "Bebas Neue", sans-serif !important;
+            letter-spacing: 1px;
+        }
+
+        .text-primary {
+            color: var(--primary) !important;
+        }
+
+        .bg-img-hero {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-size: cover;
+            background-position: center;
+            z-index: 0;
+        }
+
+        .img-cover-full {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .logo-header-custom {
+            font-size: 28px;
+            color: #fff;
+        }
+
+        .bg-hero-custom {
+            background-image: url('https://images.unsplash.com/photo-1503951914875-befbb7118d83?q=80&w=1920&auto=format&fit=crop');
+            opacity: 0.6;
+        }
+
+        .hero-title-large {
+            font-size: 15vw;
+            line-height: 1;
+        }
+
+        /* New classes for lint fixes */
+        .particles-container {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            z-index: 1;
+        }
+
+        .bg-color-black {
+            background-color: var(--black);
+        }
+
+        .content-z-2 {
+            z-index: 2;
+        }
+
+        .overlay-black {
+            background: black;
+            opacity: 0.7;
+            width: 100%;
+            height: 100%;
+        }
+
+        .img-circular {
+            overflow: hidden;
+            border-radius: 50%;
+        }
+
+        .margin-0 {
+            margin: 0 !important;
+        }
+    </style>
+</head>
+
+<body class="counter-scroll">
+    <canvas class="cursor-trail d-none d-xl-block" id="trail"></canvas>
+
+    <!-- Scroll Top -->
+    <button id="goTop" aria-label="Scroll to top">
+        <span class="border-progress"></span>
+        <span class="ic-wrap">
+            <span class="icon icon-arrow-caret-right"></span>
+        </span>
+    </button>
+    <!-- /Scroll Top -->
+
+    <!-- Preload -->
+    <div class="preloader overflow-hidden">
+        <div class="site-name"><span>IRONCROWN</span></div>
+        <div class="preloader-gutters">
+            <div class="bar">
+                <div class="inner-bar"></div>
+            </div>
+            <div class="bar">
+                <div class="inner-bar"></div>
+            </div>
+            <div class="bar">
+                <div class="inner-bar"></div>
+            </div>
+            <div class="bar">
+                <div class="inner-bar"></div>
+            </div>
+            <div class="bar">
+                <div class="inner-bar"></div>
+            </div>
+            <div class="bar">
+                <div class="inner-bar"></div>
+            </div>
+            <div class="bar">
+                <div class="inner-bar"></div>
+            </div>
+            <div class="bar">
+                <div class="inner-bar"></div>
+            </div>
+        </div>
+    </div>
+    <!-- /Preload -->
+
+    <main id="wrapper">
+        <!-- Header -->
+        <header class="tf-header">
+            <div class="header-inner">
+                <div class="container">
+                    <div class="row justify-content-between align-items-center">
+                        <div class="col-auto col-md-2">
+                            <a href="index.html" class="logo-site logo-header-custom">
+                                IRONCROWN
+                            </a>
+                        </div>
+                        <div class="col d-none d-md-block text-center">
+                            <div class="box-navigation justify-content-center">
+                                <ul class="nav-menu-main justify-content-center">
+                                    <li class="menu-item"><a href="#workScroll"
+                                            class="item-link link text-caption"><span>01
+                                                /</span>GALLERY</a></li>
+                                    <li class="menu-item"><a href="#serviceScroll"
+                                            class="item-link link text-caption"><span>02
+                                                /</span>SERVICES</a>
+                                    </li>
+                                    <li class="menu-item"><a href="#aboutScroll"
+                                            class="item-link link text-caption"><span>03
+                                                /</span>ABOUT</a></li>
+                                    <!-- <li class="menu-item"><a href="#contactScroll"
+                                            class="item-link link text-caption"><span>04
+                                                /</span>CONTACT</a>
+                                    </li> -->
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="col-auto col-md-2 d-flex justify-content-end align-items-center">
+                            <a href="#contactScroll" class="tf-btn d-none d-md-inline-flex">
+                                BOOK NOW
+                            </a>
+                            <button type="button" aria-label="Open Mobile Menu"
+                                class="btn-mobile-menu open-mb-menu text-caption text-white link d-md-none ms-3">
+                                <i class="icon icon-menu"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <!-- /Header -->
+        <!-- Hero Banner -->
+        <section class="section-hero-v1 position-relative overflow-hidden">
+            <div class="bg-img-hero bg-hero-custom"></div>
+            <div class="overlay overlay-black"></div>
+            <div id="particles-js" class="particles-container"></div>
+
+            <div class="content-wrap content-z-2 position-relative pt-5 mt-5">
+                <div class="container pt-5">
+                    <div class="row pt-5">
+                        <div class="col-md-8">
+                            <div class="col-left">
+                                <ul class="tf-list vertical text-caption fw-medium ">
+                                    <li><a href="#" class="link effectFade fadeUp">PRECISION</a></li>
+                                    <li><a href="#" class="link effectFade fadeUp">DISCIPLINE</a></li>
+                                    <li><a href="#" class="link effectFade fadeUp">STYLE</a></li>
+                                </ul>
+                                <div class="davies-large">
+                                    <div class="effectFade fadeRotateX hero-title-large text-white">
+                                        IRON<span class="text-primary">CROWN</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="col-right">
+                                <div
+                                    class="top text-caption fw-medium d-flex justify-content-between align-items-center effectFade">
+                                    <p class="title text-has-dot text-white">
+                                        <span class="br-dot bg-primary"></span>
+                                        OPEN FOR APPOINTMENTS
+                                    </p>
+                                    <span class="text-white">
+                                        © 2025
+                                    </span>
+                                </div>
+                                <div class="bot">
+                                    <p class="desc text-white-64 effectFade fadeRight view-visible">
+                                        Crafted for Men Who Lead. Precision cuts. Elevated presence.
+                                        We don’t follow trends. We sharpen identities.
+                                    </p>
+                                    <div class="effectFade fadeRight view-visible">
+                                        <a href="#contactScroll" class="tf-btn ">
+                                            BOOK APPOINTMENT
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- /Hero Banner -->
+        <!-- Select Work -->
+        <div class="section-selected-work flat-spacing pb-0" id="workScroll">
+            <div class="bg-img effectFade fadeUp">
+                <img loading="lazy" width="1440" height="720"
+                    src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?q=80&w=1440&auto=format&fit=crop"
+                    alt="Barber Shop Interior Texture">
+            </div>
+            <div class="content-wrap-1 wrap-list-btn">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-md-4">
+                            <div class="col-left mb-md-0">
+                                <p class="mini-title text-caption text-white-64 effectFade fadeUp">
+                                    SIGNATURE STYLES
+                                </p>
+                                <div class="position-relative effectFade fadeUp no-div">
+                                    <div class="slick-nav">
+                                        <!-- Clone 1 -->
+                                        <div>
+                                            <p class="text-slide text-display-2 fw-semibold">FADE</p>
+                                        </div>
+                                        <div>
+                                            <p class="text-slide text-display-2 fw-semibold">BEARD</p>
+                                        </div>
+                                        <div>
+                                            <p class="text-slide text-display-2 fw-semibold">CLASSIC</p>
+                                        </div>
+                                        <!-- Clone 2 -->
+                                        <div>
+                                            <p class="text-slide text-display-2 fw-semibold">FADE</p>
+                                        </div>
+                                        <div>
+                                            <p class="text-slide text-display-2 fw-semibold">BEARD</p>
+                                        </div>
+                                        <div>
+                                            <p class="text-slide text-display-2 fw-semibold">CLASSIC</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-8">
+                            <div class="col-right">
+                                <div class="slick-for">
+                                    <!-- Clone 1 -->
+                                    <div>
+                                        <div class="image effectFade fadeZoom">
+                                            <img src="https://images.unsplash.com/photo-1593702295094-aea8c5cadd7c?auto=format&fit=crop&w=800&q=80"
+                                                alt="Barber Cut Fade" width="800" height="600">
+                                        </div>
+                                    </div>
+                                    <div>
+                                        <div class="image">
+                                            <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=800&q=80"
+                                                alt="Beard Trim" width="800" height="600">
+                                        </div>
+                                    </div>
+                                    <div>
+                                        <div class="image">
+                                            <img src="https://images.unsplash.com/photo-1503951914875-befbb7118d83?auto=format&fit=crop&w=800&q=80"
+                                                alt="Classic Cut" width="800" height="600">
+                                        </div>
+                                    </div>
+                                    <!-- Clone 2 -->
+                                    <div>
+                                        <div class="image">
+                                            <img src="https://images.unsplash.com/photo-1593702295094-aea8c5cadd7c?auto=format&fit=crop&w=800&q=80"
+                                                alt="Barber Cut Fade" width="800" height="600">
+                                        </div>
+                                    </div>
+                                    <div>
+                                        <div class="image">
+                                            <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=800&q=80"
+                                                alt="Beard Trim" width="800" height="600">
+                                        </div>
+                                    </div>
+                                    <div>
+                                        <div class="image">
+                                            <img src="https://images.unsplash.com/photo-1503951914875-befbb7118d83?auto=format&fit=crop&w=800&q=80"
+                                                alt="Classic Cut" width="800" height="600">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="content-wrap-2">
+                <div class="container position-relative z-5">
+                    <div class="row">
+                        <div class="col-md-4">
+                            <ul class="work-tag">
+                                <!-- Clone 1 -->
+                                <li>
+                                    <div class="group-btn">
+                                        <a href="#" class="tf-btn style-2">
+                                            FADES
+                                        </a>
+                                        <a href="#" class="tf-btn style-2">
+                                            SCISSOR CUTS
+                                        </a>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="group-btn">
+                                        <a href="#" class="tf-btn style-2">
+                                            BEARD TRIMS
+                                        </a>
+                                        <a href="#" class="tf-btn style-2">
+                                            HOT TOWEL
+                                        </a>
+                                        <a href="#" class="tf-btn style-2">
+                                            STYLING
+                                        </a>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="group-btn">
+                                        <a href="#" class="tf-btn style-2">
+                                            CLASSIC CUTS
+                                        </a>
+                                        <a href="#" class="tf-btn style-2">
+                                            MODERN STYLES
+                                        </a>
+                                    </div>
+                                </li>
+                                <!-- Clone 2 -->
+                                <li>
+                                    <div class="group-btn">
+                                        <a href="#" class="tf-btn style-2">
+                                            FADES
+                                        </a>
+                                        <a href="#" class="tf-btn style-2">
+                                            SCISSOR CUTS
+                                        </a>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="group-btn">
+                                        <a href="#" class="tf-btn style-2">
+                                            BEARD TRIMS
+                                        </a>
+                                        <a href="#" class="tf-btn style-2">
+                                            HOT TOWEL
+                                        </a>
+                                        <a href="#" class="tf-btn style-2">
+                                            STYLING
+                                        </a>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="group-btn">
+                                        <a href="#" class="tf-btn style-2">
+                                            CLASSIC CUTS
+                                        </a>
+                                        <a href="#" class="tf-btn style-2">
+                                            MODERN STYLES
+                                        </a>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="col-6 col-md-4">
+                            <div class="group-btn-slider">
+                                <div class="btn-nav-swiper cs-pointer text-caption fw-medium link nav-prev-swiper">
+                                    <i class="icon icon-arrow-long-left"></i>
+                                    PREV
+                                </div>
+                                <div class="btn-nav-swiper cs-pointer text-caption fw-medium link nav-next-swiper">
+                                    NEXT
+                                    <i class="icon icon-arrow-long-right"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-4">
+                            <div class="col-right">
+                                <p class="text-display-2 letter-space--3 fw-semibold">
+                                    20<span class="text-primary">25</span>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- /Select Work -->
+        <!-- Feature -->
+        <section class="section-feature flat-spacing tf-btn-swiper-main">
+            <div class="container">
+                <div class="s-header">
+                    <h2 class="text-display-2 fw-semibold letter-space--3 effectFade fadeUp">
+                        OUR TEAM
+                    </h2>
+                    <a href="#" class="tf-btn">
+                        BROWSE ALL
+                    </a>
+                </div>
+                <div class="position-relative">
+                    <div dir="ltr" class="swiper tf-swiper swiper-feature" data-preview="2" data-tablet="2"
+                        data-mobile-sm="1" data-mobile="1" data-space-lg="40" data-space-md="30" data-space="15"
+                        data-pagination="1" data-pagination-sm="1" data-pagination-md="2" data-pagination-lg="2">
+                        <div class="swiper-wrapper">
+                            <!-- item 1 -->
+                            <div class="swiper-slide">
+                                <div class="wg-feature-v01 hover-img main-mouse-hover">
+                                    <a href="#" class="feature-image img-style" aria-label="View Profile">
+                                        <img loading="lazy" width="628" height="471"
+                                            src="https://images.unsplash.com/photo-1580852300654-03c803a14e24?auto=format&fit=crop&w=600&q=80"
+                                            alt="David King - Top Stylist">
+                                    </a>
+                                    <div class="feature-content">
+                                        <div class="info">
+                                            <p class="tag text-white-64 letter-space--1">Top Stylist</p>
+                                            <h5 class="name letter-space--2">
+                                                <a href="#" class="link">DAVID KING</a>
+                                            </h5>
+                                        </div>
+                                        <h5 class="price letter-space--2 text-primary">
+                                            ELITE
+                                        </h5>
+                                    </div>
+                                    <div class="tf-mouse">
+                                        <a href="#" class="action tf-btn-2" aria-label="View Details">
+                                            <i class="icon icon-arrow-long-right"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- item 2 -->
+                            <div class="swiper-slide">
+                                <div class="wg-feature-v01 hover-img main-mouse-hover">
+                                    <a href="#" class="feature-image img-style">
+                                        <img loading="lazy" width="628" height="471"
+                                            src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?auto=format&fit=crop&w=600&q=80"
+                                            alt="John Doe - Master Barber">
+                                    </a>
+                                    <div class="feature-content">
+                                        <div class="info">
+                                            <p class="tag text-white-64 letter-space--1">Master Barber</p>
+                                            <h5 class="name letter-space--2">
+                                                <a href="#" class="link">JOHN DOE</a>
+                                            </h5>
+                                        </div>
+                                        <h5 class="price letter-space--2 text-primary">
+                                            EXPERT
+                                        </h5>
+                                    </div>
+                                    <div class="tf-mouse">
+                                        <a href="#" class="action tf-btn-2" aria-label="View Details">
+                                            <i class="icon icon-arrow-long-right"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- item 2 -->
+                            <div class="swiper-slide">
+                                <div class="wg-feature-v01 hover-img main-mouse-hover">
+                                    <a href="#" class="feature-image img-style">
+                                        <img loading="lazy" width="628" height="471"
+                                            src="https://images.unsplash.com/photo-1595152772835-219674b2a8a6?auto=format&fit=crop&w=600&q=80"
+                                            alt="Mike Smith - Senior Stylist">
+                                    </a>
+                                    <div class="feature-content">
+                                        <div class="info">
+                                            <p class="tag text-white-64 letter-space--1">Senior Stylist</p>
+                                            <h5 class="name letter-space--2">
+                                                <a href="#" class="link">MIKE SMITH</a>
+                                            </h5>
+                                        </div>
+                                        <h5 class="price letter-space--2 text-primary">
+                                            PRO
+                                        </h5>
+                                    </div>
+                                    <div class="tf-mouse">
+                                        <a href="#" class="action tf-btn-2" aria-label="View Details">
+                                            <i class="icon icon-arrow-long-right"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- item 3 -->
+                            <div class="swiper-slide main-mouse-hover">
+                                <div class="wg-feature-v01 hover-img">
+                                    <a href="#" class="feature-image img-style">
+                                        <img loading="lazy" width="628" height="471"
+                                            src="https://images.unsplash.com/photo-1618077360395-f3068be8e001?auto=format&fit=crop&w=600&q=80"
+                                            alt="Alex Ray - Barber">
+                                    </a>
+                                    <div class="feature-content">
+                                        <div class="info">
+                                            <p class="tag text-white-64 letter-space--1">Barber</p>
+                                            <h5 class="name letter-space--2">
+                                                <a href="#" class="link">ALEX RAY</a>
+                                            </h5>
+                                        </div>
+                                        <h5 class="price letter-space--2 text-primary">
+                                            SKILLED
+                                        </h5>
+                                    </div>
+                                    <div class="tf-mouse">
+                                        <a href="#" class="action tf-btn-2" aria-label="View Details">
+                                            <i class="icon icon-arrow-long-right"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="group-btn-slider">
+                            <div class="btn-nav-swiper text-caption fw-medium link nav-prev-swiper">
+                                <i class="icon icon-arrow-long-left"></i>
+                                PREV
+                            </div>
+                            <div class="btn-nav-swiper text-caption fw-medium link nav-next-swiper">
+                                NEXT
+                                <i class="icon icon-arrow-long-right"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- <div class="hover-wrap left main-mouse-hover">
+                        <div class="action tf-btn-2 nav-prev-swiper-2 tf-mouse mode-2">
+                            <i class="icon icon-arrow-long-left"></i>
+                        </div>
+                    </div>
+                    <div class="hover-wrap right main-mouse-hover">
+                        <div class="action tf-btn-2 nav-next-swiper-2 tf-mouse mode-2">
+                            <i class="icon icon-arrow-long-right"></i>
+                        </div>
+                    </div> -->
+                </div>
+            </div>
+        </section>
+        <!-- /Feature -->
+        <!-- Service -->
+        <section class="section-service-2 overflow-hidden flat-spacing" id="serviceScroll">
+            <div class="bg-image-list">
+                <div class="bg-image">
+                    <img loading="lazy" width="1440" height="938"
+                        src="https://images.unsplash.com/photo-1503951914875-befbb7118d83?auto=format&fit=crop&w=1440&q=80"
+                        alt="Background">
+                    <div class="img-item">
+                        <div class="overlay-black"></div>
+                    </div>
+                </div>
+                <div class="bg-image">
+                    <img loading="lazy" width="1440" height="938"
+                        src="https://images.unsplash.com/photo-1532710093739-9470acff878f?auto=format&fit=crop&w=1440&q=80"
+                        alt="Service Background">
+                    <div class="img-item">
+                        <div class="overlay-black"></div>
+                    </div>
+                </div>
+                <div class="bg-image">
+                    <img loading="lazy" width="1440" height="938"
+                        src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=1440&q=80"
+                        alt="Service Background">
+                    <div class="img-item">
+                        <div class="overlay-black"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="container">
+                <div class="s-header s-header-scroll">
+                    <h2 class="text-display-2 fw-semibold effectFade fadeUp">
+                        SERVICES
+                    </h2>
+                </div>
+            </div>
+            <div class="container">
+                <div class="wrap-control position-relative">
+                    <div class="wg-service-2">
+                        <div class="main-image">
+                            <div class="image">
+                                <img loading="lazy" width="424" height="530"
+                                    src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?auto=format&fit=crop&w=600&q=80"
+                                    alt="Precision Haircut">
+                            </div>
+                            <div class="action tf-btn-2 cs-pointer">
+                                <i class="icon icon-arrow-long-right"></i>
+                            </div>
+                        </div>
+                        <div class="center">
+                            <h5 class="title">
+                                PRECISION HAIRCUTS
+                            </h5>
+                            <p class="desc">
+                                Classic & modern styles tailored to your face shape and lifestyle. We don't just cut
+                                hair; we sculpt your look.
+                            </p>
+                            <div class="br-line d-flex"></div>
+                            <ul class="tf-list vertical">
+                                <li class="letter-space--1">
+                                    <span class="text-primary">//</span> Fade & Taper
+                                </li>
+                                <li class="letter-space--1">
+                                    <span class="text-primary">//</span> Classic Cuts
+                                </li>
+                                <li class="letter-space--1">
+                                    <span class="text-primary">//</span> Modern & Textured
+                                </li>
+                            </ul>
+                            <a href="#contactScroll" class="tf-btn">
+                                START A PROJECT
+                            </a>
+                        </div>
+                        <div class="image-simu">
+                        </div>
+                        <div class="image-2">
+                            <img loading="lazy" width="212" height="265"
+                                src="https://images.unsplash.com/photo-1512690459411-b9245aed614b?auto=format&fit=crop&w=300&q=80"
+                                alt="Service Mini">
+                        </div>
+                    </div>
+                    <div class="wg-service-2">
+                        <div class="main-image">
+                            <div class="image">
+                                <img loading="lazy" width="424" height="530"
+                                    src="https://images.unsplash.com/photo-1512690459411-b9245aed614b?auto=format&fit=crop&w=600&q=80"
+                                    alt="Classic Shave">
+                            </div>
+                            <div class="action tf-btn-2 cs-pointer">
+                                <i class="icon icon-arrow-long-right"></i>
+                            </div>
+                        </div>
+                        <div class="center">
+                            <h5 class="title">
+                                CLASSIC SHAVES
+                            </h5>
+                            <p class="desc">
+                                Traditional hot towel shaves with straight razors and premium oils. A ritual of
+                                relaxation and luxury.
+                            </p>
+                            <div class="br-line d-flex"></div>
+                            <ul class="tf-list vertical">
+                                <li class="letter-space--1">
+                                    <span class="text-primary">//</span> Hot Towel Treatment
+                                </li>
+                                <li class="letter-space--1">
+                                    <span class="text-primary">//</span> Straight Razor Shave
+                                </li>
+                                <li class="letter-space--1">
+                                    <span class="text-primary">//</span> Aftershave Care
+                                </li>
+                            </ul>
+                            <a href="#contactScroll" class="tf-btn">
+                                START A PROJECT
+                            </a>
+                        </div>
+                        <div class="image-simu">
+                        </div>
+                        <div class="image-2">
+                            <img loading="lazy" width="212" height="265"
+                                src="https://images.unsplash.com/photo-1520110120835-c96534a4c984?auto=format&fit=crop&w=300&q=80"
+                                alt="Service Mini">
+                        </div>
+                    </div>
+                    <div class="wg-service-2">
+                        <div class="main-image">
+                            <div class="image">
+                                <img loading="lazy" width="424" height="530"
+                                    src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=600&q=80"
+                                    alt="Beard Grooming">
+                            </div>
+                            <div class="action tf-btn-2 cs-pointer">
+                                <i class="icon icon-arrow-long-left"></i>
+                            </div>
+                        </div>
+                        <div class="center">
+                            <h5 class="title">
+                                BEARD GROOMING
+                            </h5>
+                            <p class="desc">
+                                Expert shaping and trimming to keep your beard looking sharp and well-maintained.
+                            </p>
+                            <div class="br-line d-flex"></div>
+                            <ul class="tf-list vertical">
+                                <li class="letter-space--1">
+                                    <span class="text-primary">//</span> Beard Shaping
+                                </li>
+                                <li class="letter-space--1">
+                                    <span class="text-primary">//</span> Trimming
+                                </li>
+                                <li class="letter-space--1">
+                                    <span class="text-primary">//</span> Conditioning
+                                </li>
+                            </ul>
+                            <a href="#contactScroll" class="tf-btn">
+                                START A PROJECT
+                            </a>
+                        </div>
+                        <div class="image-simu">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- /Service -->
+        <!-- Process -->
+        <section class="section-process flat-spacing">
+            <div class="container">
+                <div class="s-header">
+                    <h2 class="title text-display-2 letter-space--3 fw-semibold effectFade fadeUp">
+                        The Experience
+                    </h2>
+                </div>
+                <div class="process-list">
+                    <div dir="ltr" class="swiper swiper-process">
+                        <div class="swiper-wrapper">
+                            <!-- item 1 -->
+                            <div class="swiper-slide effectFade fadeUp no-div">
+                                <div class="wg-process">
+                                    <div class="bg-img">
+                                        <img loading="lazy" width="509" height="509"
+                                            src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=600&q=80"
+                                            alt="Process Background">
+                                    </div>
+                                    <div class="content position-relative z-5">
+                                        <div class="img-icon img-circular">
+                                            <img loading="lazy" width="120" height="120"
+                                                src="https://images.unsplash.com/photo-1493246318656-5bfd4cfb29b8?auto=format&fit=crop&w=200&q=80"
+                                                alt="Reception">
+                                        </div>
+
+                                        <div>
+                                            <h5 class="title letter-space--2">
+                                                <a href="#" class="link">
+                                                    The Reception <br class="d-none d-sm-block">
+                                                    Welcome & Consultation
+                                                </a>
+                                            </h5>
+                                            <div class="br-line"></div>
+                                            <div class="bot">
+                                                <div class="img-item">
+                                                    <h3 class="text-primary margin-0">01</h3>
+                                                </div>
+                                                <p class="desc text-body-3 letter-space--1 text-white-64">
+                                                    We start with a warm welcome and a quick consultation to understand
+                                                    your style and needs.
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- item 2 -->
+                            <div class="swiper-slide effectFade fadeUp no-div">
+                                <div class="wg-process">
+                                    <div class="bg-img">
+                                        <img loading="lazy" width="509" height="509"
+                                            src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=600&q=80"
+                                            alt="Process Background">
+                                    </div>
+                                    <div class="content position-relative z-5">
+                                        <div class="img-icon img-circular">
+                                            <img loading="lazy" width="120" height="120"
+                                                src="https://images.unsplash.com/photo-1504198266287-1659872e6590?auto=format&fit=crop&w=200&q=80"
+                                                alt="Cut">
+                                        </div>
+
+                                        <div>
+                                            <h5 class="title letter-space--2">
+                                                <a href="#" class="link">
+                                                    The Cut <br class="d-none d-sm-block">
+                                                    Precision & Detail
+                                                </a>
+                                            </h5>
+                                            <div class="br-line"></div>
+                                            <div class="bot">
+                                                <div class="img-item">
+                                                    <h3 class="text-primary margin-0">02</h3>
+                                                </div>
+                                                <p class="desc text-body-3 letter-space--1 text-white-64">
+                                                    Our barbers execute with precision, ensuring every cut is clean and
+                                                    intentional.
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- item 3 -->
+                            <div class="swiper-slide effectFade fadeUp no-div">
+                                <div class="wg-process">
+                                    <div class="bg-img">
+                                        <img loading="lazy" width="509" height="509"
+                                            src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=600&q=80"
+                                            alt="Process Background">
+                                    </div>
+                                    <div class="content position-relative z-5">
+                                        <div class="img-icon img-circular">
+                                            <img loading="lazy" width="120" height="120"
+                                                src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=200&q=80"
+                                                alt="Finish">
+                                        </div>
+
+                                        <div>
+                                            <h5 class="title letter-space--2">
+                                                <a href="#" class="link">
+                                                    The Finish <br class="d-none d-sm-block">
+                                                    Styling & Refresh
+                                                </a>
+                                            </h5>
+                                            <div class="br-line"></div>
+                                            <div class="bot">
+                                                <div class="img-item">
+                                                    <h3 class="text-primary margin-0">03</h3>
+                                                </div>
+                                                <p class="desc text-body-3 letter-space--1 text-white-64">
+                                                    We finish with premium products and styling tips to keep you looking
+                                                    sharp until your next visit.
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="sw-dot-default tf-pag-nav justify-content-center d-xl-none"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- /Process -->
+        <!-- About Me -->
+        <section class="section-about-me flat-spacing" id="aboutScroll">
+            <div class="s-img-bg">
+                <img loading="lazy" width="1440" height="906"
+                    src="https://images.unsplash.com/photo-1532710093739-9470acff878f?auto=format&fit=crop&w=1440&q=80"
+                    alt="Background">
+            </div>
+            <div class="container position-relative z-5">
+                <div class="row">
+                    <div class="col-lg-5">
+                        <div class="col-left mb-lg-0">
+                            <div class="davies-video">
+                                <img src="https://images.unsplash.com/photo-1534353436294-0dbd4bdac845?auto=format&fit=crop&w=800&q=80"
+                                    alt="Barbershop Atmosphere" class="img-cover-full">
+                            </div>
+
+
+                        </div>
+                    </div>
+                    <div class="offset-lg-1 col-lg-6 offset-xl-2 col-xl-5">
+                        <div class="col-right">
+                            <h6 class="mini-title text-caption text-white-64">
+                                ABOUT US
+                            </h6>
+                            <div class="text-color-change">
+                                <h5 class="desc letter-space--2 fw-normal ">
+                                    IronCrown Barbers is a global men’s grooming brand built on precision, discipline,
+                                    and style.
+                                    Every cut is intentional. Every detail matters. We don't just follow trends; we set
+                                    the standard.
+                                </h5>
+                            </div>
+                            <div class="br-line"></div>
+                            <ul class="experience-list overflow-hidden">
+                                <li>WHY CHOOSE US?</li>
+                                <li class="effectFade fadeRight">
+                                    <p class="exp_name">Consultation First</p>
+                                    <p class="exp_year">We listen before we cut.</p>
+                                </li>
+                                <li class="effectFade fadeRight">
+                                    <p class="exp_name">Precision Timing</p>
+                                    <p class="exp_year">No rushing. 45-minute slots.</p>
+                                </li>
+                                <li class="effectFade fadeRight">
+                                    <p class="exp_name">Relaxing Atmosphere</p>
+                                    <p class="exp_year">A space built for men.</p>
+                                </li>
+                                <li class="effectFade fadeRight">
+                                    <p class="exp_name">Master Barbers</p>
+                                    <p class="exp_year">Top-tier global talent.</p>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- About Me -->
+
+
+
+
+
+
+
+        <!-- Footer -->
+        <!-- Footer -->
+        <footer class="tf-footer">
+            <div class="container">
+                <div class="row">
+                    <!-- Brand Column -->
+                    <div class="col-lg-4 col-md-6 mb-5 mb-lg-0">
+                        <div class="footer-brand">
+                            <h2 class="effectFade fadeUp">IRONCROWN</h2>
+                            <p class="effectFade fadeUp" data-delay="0.1">
+                                Defining modern masculinity through precision, style, and luxury grooming
+                                experiences.
+                            </p>
+                            <div class="social-links d-flex gap-3 effectFade fadeUp" data-delay="0.2">
+                                <a href="#" class="text-white hover-primary" aria-label="Instagram"><i
+                                        class="icon icon-instagram h4"></i></a>
+                                <a href="#" class="text-white hover-primary" aria-label="Facebook"><i
+                                        class="icon icon-facebook h4"></i></a>
+                                <a href="#" class="text-white hover-primary" aria-label="Twitter"><i
+                                        class="icon icon-twitter h4"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Quick Links -->
+                    <div class="col-lg-2 col-md-6 mb-5 mb-lg-0">
+                        <div class="footer-widget">
+                            <h5 class="effectFade fadeUp">EXPLORE</h5>
+                            <ul class="footer-menu-list effectFade fadeUp" data-delay="0.1">
+                                <li><a href="#workScroll">Gallery</a></li>
+                                <li><a href="#serviceScroll">Services</a></li>
+                                <li><a href="#aboutScroll">About Us</a></li>
+                                <li><a href="#contactScroll">Book Now</a></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Services -->
+                    <div class="col-lg-2 col-md-6 mb-5 mb-lg-0">
+                        <div class="footer-widget">
+                            <h5 class="effectFade fadeUp">SERVICES</h5>
+                            <ul class="footer-menu-list effectFade fadeUp" data-delay="0.1">
+                                <li><a href="#">Haircuts</a></li>
+                                <li><a href="#">Shaves</a></li>
+                                <li><a href="#">Beard Trim</a></li>
+                                <li><a href="#">Styling</a></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Contact -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="footer-widget">
+                            <h5 class="effectFade fadeUp">CONTACT</h5>
+                            <ul class="footer-contact footer-menu-list effectFade fadeUp" data-delay="0.1">
+                                <li>
+                                    <i class="icon icon-map-pin"></i>
+                                    <span>123 Royal Street, London, UK</span>
+                                </li>
+                                <li>
+                                    <i class="icon icon-phone"></i>
+                                    <span>+44 (0) 20 7123 4567</span>
+                                </li>
+                                <li>
+                                    <i class="icon icon-mail"></i>
+                                    <span>info@ironcrown.com</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="footer-bottom d-flex justify-content-between align-items-center flex-wrap gap-3">
+                    <p class="text-caption text-white-64 mb-0">
+                        © 2025 IRONCROWN BARBERS. ALL RIGHTS RESERVED.
+                    </p>
+                    <a href="#wrapper" class="text-primary text-caption fw-bold d-flex align-items-center gap-2">
+                        BACK TO TOP <i class="icon icon-arrow-up"></i>
+                    </a>
+                </div>
+            </div>
+        </footer>
+        <!-- /Footer -->
+    </main>
+    <!-- Mobile Menu -->
+    <div class="offcanvas-menu">
+        <div class="offcanvas-content">
+            <div class="container h-100">
+                <div class="offcanvas-content_wrapin">
+                    <div class="canvas_head">
+                        <a href="index.html" class="logo-site" aria-label="IronCrown Home">
+                            <i class="icon icon-davies-logo"></i>
+                        </a>
+                        <div class="btn-mobile-menu close-mb-menu text-caption link">
+                            <i class="icon icon-close"></i>
+                            CLOSE
+                        </div>
+                    </div>
+                    <div class="canvas_center">
+                        <ul class="nav-ul-mb">
+                            <li>
+                                <div class="item close-mb-menu">
+                                    <a href="#workScroll" class="mb-menu-link text-display-1">
+                                        <span class="text">Works</span>
+                                        <div class="infiniteSlide_text_main">
+                                            <div class="infiniteSlide infiniteSlide_text" data-clone="5">
+                                                <p class="text-body-2 letter-space--1">
+                                                    <span class="text-primary">//</span> View Works
+                                                </p>
+                                                <p class="text-body-2 letter-space--1">
+                                                    <span class="text-primary">//</span> View Works
+                                                </p>
+                                                <p class="text-body-2 letter-space--1">
+                                                    <span class="text-primary">//</span> View Works
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </a>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="item close-mb-menu">
+                                    <a href="#aboutScroll" class="mb-menu-link text-display-1">
+                                        <span class="text">About</span>
+                                        <div class="infiniteSlide_text_main">
+                                            <div class="infiniteSlide infiniteSlide_text" data-clone="5">
+                                                <p class="text-body-2 letter-space--1">
+                                                    <span class="text-primary">//</span> View About
+                                                </p>
+                                                <p class="text-body-2 letter-space--1">
+                                                    <span class="text-primary">//</span> View About
+                                                </p>
+                                                <p class="text-body-2 letter-space--1">
+                                                    <span class="text-primary">//</span> View About
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </a>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="item close-mb-menu">
+                                    <a href="#serviceScroll" class="mb-menu-link text-display-1">
+                                        <span class="text">Services</span>
+                                        <div class="infiniteSlide_text_main">
+                                            <div class="infiniteSlide infiniteSlide_text" data-clone="5">
+                                                <p class="text-body-2 letter-space--1">
+                                                    <span class="text-primary">//</span> View Services
+                                                </p>
+                                                <p class="text-body-2 letter-space--1">
+                                                    <span class="text-primary">//</span> View Services
+                                                </p>
+                                                <p class="text-body-2 letter-space--1">
+                                                    <span class="text-primary">//</span> View Services
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </a>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="item close-mb-menu">
+                                    <a href="#contactScroll" class="mb-menu-link text-display-1">
+                                        <span class="text">Contact</span>
+                                        <div class="infiniteSlide_text_main">
+                                            <div class="infiniteSlide infiniteSlide_text" data-clone="5">
+                                                <p class="text-body-2 letter-space--1">
+                                                    <span class="text-primary">//</span> View Contact
+                                                </p>
+                                                <p class="text-body-2 letter-space--1">
+                                                    <span class="text-primary">//</span> View Contact
+                                                </p>
+                                                <p class="text-body-2 letter-space--1">
+                                                    <span class="text-primary">//</span> View Contact
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </a>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="canvas_foot">
+                        <div class="left">
+                            <a href="mailto:info@ironcrown.com" class="link text-caption">INFO@IRONCROWN.COM</a>
+                            <p class="text-caption">
+                                CUP <span class="clock"></span>
+                            </p>
+                        </div>
+                        <div class="right">
+                            <a href="#" class="tf-link-icon text-caption link">
+                                <i class="icon icon-arrow-top-right"></i>
+                                TWITTER (X)
+                            </a>
+                            <a href="#" class="tf-link-icon text-caption link">
+                                <i class="icon icon-arrow-top-right"></i>
+                                DRIBBBLE
+                            </a>
+                            <a href="#" class="tf-link-icon text-caption link">
+                                <i class="icon icon-arrow-top-right"></i>
+                                LINKEDIN
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- /Mobile Menu -->
+    <!-- Javascript -->
+    <script src="assets/js/jquery.min.js"></script>
+
+    <script src="assets/js/bootstrap.min.js"></script>
+
+    <script src="assets/js/jquery.nice-select.min.js"></script>
+    <script src="assets/js/swiper-bundle.min.js"></script>
+    <script src="assets/js/slick.min.js"></script>
+    <script src="assets/js/odometer.min.js"></script>
+    <script src="assets/js/carousel.js"></script>
+    <script src="assets/js/infinityslide.js"></script>
+    <script src="assets/js/ScrollSmooth.js"></script>
+    <script src="assets/js/gsap.min.js"></script>
+    <script src="assets/js/SplitText.min.js"></script>
+    <script src="assets/js/ScrollTrigger.min.js"></script>
+    <script src="assets/js/ScrollToPlugin.min.js"></script>
+    <script src="assets/js/gsapAnimation.js"></script>
+
+    <script src="assets/js/main.js"></script>
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            if (document.getElementById('particles-js')) {
+                particlesJS("particles-js", {
+                    "particles": {
+                        "number": {
+                            "value": 50,
+                            "density": {
+                                "enable": true,
+                                "value_area": 800
+                            }
+                        },
+                        "color": {
+                            "value": "#B87333"
+                        },
+                        "shape": {
+                            "type": "circle"
+                        },
+                        "opacity": {
+                            "value": 0.5,
+                            "random": true
+                        },
+                        "size": {
+                            "value": 3,
+                            "random": true
+                        },
+                        "line_linked": {
+                            "enable": true,
+                            "distance": 150,
+                            "color": "#B87333",
+                            "opacity": 0.2,
+                            "width": 1
+                        },
+                        "move": {
+                            "enable": true,
+                            "speed": 2,
+                            "direction": "none",
+                            "random": false,
+                            "straight": false,
+                            "out_mode": "out",
+                            "bounce": false,
+                            "attract": {
+                                "enable": false,
+                                "rotateX": 600,
+                                "rotateY": 1200
+                            }
+                        }
+                    },
+                    "interactivity": {
+                        "detect_on": "canvas",
+                        "events": {
+                            "onhover": {
+                                "enable": true,
+                                "mode": "grab"
+                            },
+                            "onclick": {
+                                "enable": true,
+                                "mode": "push"
+                            },
+                            "resize": true
+                        }
+                    },
+                    "retina_detect": true
+                });
+            }
+        });
+    </script>
+</body>
+
+</html>
